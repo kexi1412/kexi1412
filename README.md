@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kexi1412&show_icons=true&theme=tokyonight&hide_border=true" alt="kexi1412's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kexi1412&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kexi1412&theme=tokyonight" alt="kexi1412's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kexi1412&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## 🔧 What I build
